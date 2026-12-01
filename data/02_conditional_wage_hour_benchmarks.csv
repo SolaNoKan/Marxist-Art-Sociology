@@ -1,0 +1,4 @@
+era,medium,ticket_price_usd,hourly_mfg_wage_usd,work_hours_low,work_hours_mid,work_hours_high,scope_and_notes
+1905,"Pittsburgh Nickelodeon (5-cent admission)",0.05,"0.15-0.25",0.20,0.25,0.33,"Conditional affordability estimate: $0.05 ticket / assumed $0.15-$0.25 hourly mfg wage = 12-20 min (midpoint 15 min / 0.25 hr). Measures consumer outlay, not L_copy."
+1955,"U.S. Movie Theater Admission (illustrative scenario informed by 1954 Census $0.49 indoor avg)",0.49,"1.88",0.261,0.261,0.261,"1955 mfg production worker gross avg hourly earnings $1.88 (Commerce Feb 1956 SCB Table 7 / BLS); ticket $0.49 is an illustrative scenario informed by 1954 Census of Business indoor-theater avg after admissions tax (~15.6 min)."
+1980,"Coin-Op Arcade Video Game (1 quarter play)",0.25,"7.27",0.034,0.034,0.034,"1980 mfg production worker gross avg hourly earnings $7.27 (BLS Table 23); $0.25 quarter play (~2.1 min)."

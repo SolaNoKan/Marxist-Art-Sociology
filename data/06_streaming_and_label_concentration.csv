@@ -1,0 +1,7 @@
+dataset,category,share_pct,usd_billions,scope_and_source
+"Alpha Data (2020)","Top 1% of Artists",90.0,"","Alpha Data / Rolling Stone (Sept 9, 2020) & DJ Mag: ~1.6M streaming artists covered in sample (play-count share)"
+"Alpha Data (2020)","Next 9% of Artists (Top 10% = 99.4%)",9.4,"","Alpha Data / Rolling Stone (Sept 9, 2020) & DJ Mag; nearly half of artists in sample <100 total streams"
+"Alpha Data (2020)","Bottom 90% of Artists",0.6,"","Alpha Data / Rolling Stone (Sept 9, 2020) & DJ Mag"
+"MIDiA Research (2024)","Three Major Music Groups (derived residual)",64.9,23.5,"MIDiA Research (Mar 13, 2025): derived residual = $36.2B - $10.7B - $2.0B = ~$23.5B (~65% of $36.2B expanded-rights total; $32.1B excl. expanded rights)"
+"MIDiA Research (2024)","Non-Major Labels (published share 29.7%)",29.7,10.7,"MIDiA Research (Mar 13, 2025): reported $10.7B and published 29.7% share from underlying unrounded figures ($10.7/$36.2=29.56%)"
+"MIDiA Research (2024)","Artists Direct (self-releasing)",5.5,2.0,"MIDiA Research (Mar 13, 2025): reported $2.0B (derived share ~5.5% of $36.2B)"
