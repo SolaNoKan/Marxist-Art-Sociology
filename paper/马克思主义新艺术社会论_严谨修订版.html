@@ -15,8 +15,18 @@
   body {
     background: var(--bg); color: var(--fg);
     font-family: "Microsoft YaHei", "Noto Serif SC", "PingFang SC", serif;
-    line-height: 1.82; max-width: 920px; margin: 40px auto; padding: 0 28px 80px;
+    line-height: 1.82; max-width: 920px; margin: 28px auto 40px; padding: 0 28px 80px;
   }
+  .lang-bar {
+    display: flex; justify-content: flex-end; align-items: center; gap: 10px;
+    font-size: 0.9em; padding: 8px 14px; margin-bottom: 18px;
+    background: #f5f2eb; border: 1px solid var(--border); border-radius: 6px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  .lang-bar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .lang-bar a:hover { text-decoration: underline; }
+  .lang-current { color: var(--fg); font-weight: 700; }
+  .lang-sep { color: var(--border); }
   h1 { font-size: 2.05em; text-align: center; margin-bottom: 0.25em; color: #111; }
   h2 { font-size: 1.42em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin-top: 2.1em; color: #111; }
   h3 { font-size: 1.15em; margin-top: 1.5em; color: #222; }
@@ -24,6 +34,8 @@
   ul, ol { margin: 0.7em 0 0.9em 1.4em; }
   li { margin: 0.35em 0; }
   hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }
+  blockquote { margin: 1em 0; padding: 8px 14px; background: #f7f5f0; border-left: 3px solid var(--muted); color: var(--muted); font-size: 0.94em; }
+  code { background: #f1efe9; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
   figure { margin: 1.6em 0; text-align: center; background: #fff; border: 1px solid var(--border); padding: 14px; border-radius: 8px; }
   figure img { max-width: 100%; height: auto; border-radius: 4px; }
   figcaption { font-size: 0.9em; color: var(--muted); margin-top: 8px; font-weight: bold; }
@@ -35,12 +47,14 @@
   .fn-ref { color: var(--accent); text-decoration: none; font-weight: bold; }
   .footnote { font-size: 0.88em; color: var(--muted); margin: 0.35em 0; line-height: 1.55; }
   @media print {
+    .lang-bar { display: none; }
     body { max-width: 100%; margin: 0; padding: 15mm; font-size: 10.5pt; }
     figure { break-inside: avoid; }
   }
 </style>
 </head>
 <body>
+<nav class="lang-bar" aria-label="Language switch"><span class="lang-current">中文全文（当前）</span><span class="lang-sep">|</span><a href="./A_Neo_Marxist_Sociology_of_Art_Revised.html">English Full Text</a><span class="lang-sep">|</span><a href="https://github.com/SolaNoKan/Marxist-Art-Sociology">GitHub Repo</a></nav>
 <h1>马克思主义新艺术社会论</h1>
 <h2>——价值支配、剩余精力与阶级视角下的艺术四阶段演进模型</h2>
 <p><strong>摘 要</strong></p>
@@ -96,7 +110,7 @@
 <ol>
 <li><strong>高效性（Temporal &amp; Cognitive Efficiency）</strong>：</li>
 </ol>
-<p>在获取同等即时愉悦体验的条件下，早期娱乐所耗费的<strong>体力、脑力与时间成本</strong>远低于传统高雅艺术。在时间维度上，它打破了古典音乐会或长篇叙事在特定时间点、超长时段的仪式性约束，实现了碎片化、任意时间点的快速审美满足。而这种大众消费的物质前提，正是资本主义工业化后期劳动者工作时间的历史性缩短——根据经济史学家 Huberman 与 Minns（2007）表 3（p. 548）对 1870—2000 年 13 个基准年份的跨世纪估算（全表数据已收录于 `data/01_working_hours_huberman_minns_table3.csv`；注：该表并非单一连续同口径调查，其中 1870—1913 年为全职生产工人估算[原表仅斜体 1913 年为预测值，四国均为正体]，1929 与 1938 年由原表 1、2 的每周工时与工作周数扣除缺勤推算，1950—2000 年衔接 GGDC 人均年工时），1870 年美、英、法、德四国年均工时高达 <strong>2,755—3,284 小时</strong>（美国 3,096、英国 2,755、法国 3,168、德国 3,284 小时），到 2000 年分别降至 <strong>1,878、1,653、1,443、1,463 小时</strong>（范围 <strong>1,443—1,878 小时</strong>，各国降幅 <strong>39.3%—55.5%</strong>）；同期旧大陆人口加权均值由 3,094 小时降至 1,564 小时（<strong>-49.5%</strong>），新大陆加权均值由 3,063 小时降至 1,868 小时（<strong>-39.0%</strong>，见图 3）<sup><a href="#fn-14" class="fn-ref">[14]</a></sup>。工时的长期缩减为非优势阶级释放了规模空前的<strong>“流量剩余精力”</strong>。</p>
+<p>在获取同等即时愉悦体验的条件下，早期娱乐所耗费的<strong>体力、脑力与时间成本</strong>远低于传统高雅艺术。在时间维度上，它打破了古典音乐会或长篇叙事在特定时间点、超长时段的仪式性约束，实现了碎片化、任意时间点的快速审美满足。而这种大众消费的物质前提，正是资本主义工业化后期劳动者工作时间的历史性缩短——根据经济史学家 Huberman 与 Minns（2007）表 3（p. 548）对 1870—2000 年 13 个基准年份的跨世纪估算（全表数据已收录于 <code>data/01_working_hours_huberman_minns_table3.csv</code>；注：该表并非单一连续同口径调查，其中 1870—1913 年为全职生产工人估算[原表仅斜体 1913 年为预测值，四国均为正体]，1929 与 1938 年由原表 1、2 的每周工时与工作周数扣除缺勤推算，1950—2000 年衔接 GGDC 人均年工时），1870 年美、英、法、德四国年均工时高达 <strong>2,755—3,284 小时</strong>（美国 3,096、英国 2,755、法国 3,168、德国 3,284 小时），到 2000 年分别降至 <strong>1,878、1,653、1,443、1,463 小时</strong>（范围 <strong>1,443—1,878 小时</strong>，各国降幅 <strong>39.3%—55.5%</strong>）；同期旧大陆人口加权均值由 3,094 小时降至 1,564 小时（<strong>-49.5%</strong>），新大陆加权均值由 3,063 小时降至 1,868 小时（<strong>-39.0%</strong>，见图 3）<sup><a href="#fn-14" class="fn-ref">[14]</a></sup>。工时的长期缩减为非优势阶级释放了规模空前的<strong>“流量剩余精力”</strong>。</p>
 <figure><img src="./figures/fig03_working_hours_surplus_energy.png" alt="图 3：1870–2000 年四国及旧/新大陆加权年均工时下降（Huberman &amp; Minns 2007 表 3）" /><figcaption>图 3：1870–2000 年四国及旧/新大陆加权年均工时下降（Huberman &amp; Minns 2007 表 3）</figcaption></figure>
 <ol>
 <li><strong>低门槛性（Low Pre-requisite Knowledge）</strong>：</li>
@@ -169,25 +183,25 @@
 <p>如果艺术晚期阶段真的如本文所推演的那样，是由脱离一般劳动价值、主要服务于顶层优势阶级区隔需求的“符号垄断地租”支配，那么在宏观经济史上，<strong>高端艺术品价格的长期走势应当更多与顶层群体的可支配购买力及收入集中度同频共振，而非单纯跟随全体劳动者的平均工资或社会总产出（GDP）同步波动</strong>。</p>
 <p>金融经济学家 William Goetzmann、Luc Renneboog 与 Christophe Spaenjers 于 2011 年在《美国经济评论》（<em>American Economic Review</em>）发表的《艺术与金钱》（<em>Art and Money</em>）及其同期耶鲁 ICF 工作论文（2010 年 4 月 28 日版），为这一机制提供了关键的计量检验证据<sup><a href="#fn-26" class="fn-ref">[26]</a></sup>。为避免指标混用与不可复现的外推拼接，下文严格按照工作论文表 2、表 4、表 5、表 6 及图 1—2 的样本期与变量定义展开陈述（见表 2 与图 7）：</p>
 <ol>
-<li><strong>样本期与变量口径</strong>：作者基于<strong>主要集中在伦敦（nearly all in London）</strong>的拍卖行重复交易数据构建了以<strong>实际英镑（GBP）</strong>计价的英国艺术品价格指数（指数水平在图 1 [p. 33] 以 `1765=1` 展示 <strong>1765—2007 年</strong>，图 2 [p. 34] 重定基为 `1908=1`，回归模型中的 `Art` 为对数序列，对数差分回归始于 <strong>1830 年</strong>）；而来自 Atkinson 与 Piketty（2010）的英国个人真实总收入（`Income`）、英国顶层 0.1% 收入者所占个人总收入份额（`Inequality`，按个人所得税前收入排序，不含多数资本利得）以及作者据此构造的顶层 0.1% 真实总收入对数序列（`Top income`），其可用样本与回归/协整检验期严格为 <strong>1908—2005 年</strong>（回归 $N = 96\text{–}99$）<sup><a href="#fn-26" class="fn-ref">[26]</a></sup><sup><a href="#fn-27" class="fn-ref">[27]</a></sup>。需要明确指出，<strong>原文检验的是“顶层 0.1% 个人收入份额/总收入”，而非“财富份额”，亦未将前 0.1% 群体等同于“金融从业精英”</strong>。</li>
-<li><strong>一阶差分共动检验（Table 4，1908—2005）</strong>：当仅以英国实际 GDP 增长率（`∆ GDP`，Model B1: $\beta=0.8027, \text{SE}=0.6322$）或个人总收入增长率（`∆ Income`，Model B2: $\beta=-0.0344, \text{SE}=0.1438$）解释艺术品实际回报时，系数均<strong>统计不显著</strong>（注：工作论文第 28 页排版中 `B(1)`/`B(3)` 的 `0.5199`/`0.6322` 与 `B(2)`/`B(4)` 的 `0.2849`/`0.1438` 存在排版换位，表 2 已作编辑重排并如实披露）；加入英国顶层 0.1% 收入份额变动（`∆ Inequality`）后，其系数在所有基准设定下均高度显著——控制 `∆ GDP` 时为 $12.9007^{<strong><em>}$（$\text{SE}=3.3648$，Model B3），控制 `∆ Income` 时为 $14.3493^{</strong></em>}$（$\text{SE}=4.1834$，Model B4，作者在正文第 15 页指出该模型下顶层 0.1% 收入份额每增加 1 个百分点，对应英国艺术品真实价格上涨约 <strong>14%</strong>）。进一步控制当年与滞后一期英国股票资本增值率（Panel C）后，`∆ Inequality` 仍在 5% 水平显著（Model C1: $8.7570^{<strong>}$；Model C2: $9.5855^{</strong>}$）。</li>
-<li><strong>长期协整检验与样本设定边界（Table 5、Table 6 Panel D &amp; Figure 2）</strong>：在 1908—2005 年<strong>基准无趋势项设定</strong>的 Johansen 协整检验中，英国股票总回报（Trace=5.6742, MaxEigen=5.6616）、股票资本增值（8.2766, 8.2750）、GDP（7.2942, 7.2465）与个人总收入（10.1755, 9.5352）<strong>均未拒绝“无协整关系”原假设</strong>；<strong>唯有英国顶层 0.1% 真实总收入（`Top income`）在 Trace 检验 1% 水平（$20.2675^{</strong><em>}$）与最大特征值检验 5% 水平（$17.8214^{<strong>}$）拒绝无协整</strong>（加入滞后英国股票资本增值外生变量后两者均达 1% 显著：$20.1233^{<strong></em>}$ / $18.5579^{</strong><em>}$；标准化协整系数分别为 $-0.4059^{<strong></em>}$ [SE $0.0664$] 与 $-0.4045^{</strong>*}$ [SE $0.0653$]，即长期弹性约 $+0.41$）。同时须严谨说明：工作论文 Table 6 Panel D 的战后（1945 年后）子样本检验显示，个人总收入 `Income` 也出现了 5%/10% 的协整信号而 `Top income` 显著性减弱至 10%，因此上述区分严格限定于 1908—2005 年基准无趋势设定。在历史走势上（Figure 2, pp. 15, 34），尽管英国个人真实总收入在 1908 至 1960 年代末已接近翻两番，英国实际艺术品价格指数却直到 1960 年代末才重新超越一战前高位，恰与 20 世纪前半叶英国顶层 0.1% 收入份额大幅收缩的历史时期相吻合。</li>
+<li><strong>样本期与变量口径</strong>：作者基于<strong>主要集中在伦敦（nearly all in London）</strong>的拍卖行重复交易数据构建了以<strong>实际英镑（GBP）</strong>计价的英国艺术品价格指数（指数水平在图 1 [p. 33] 以 <code>1765=1</code> 展示 <strong>1765—2007 年</strong>，图 2 [p. 34] 重定基为 <code>1908=1</code>，回归模型中的 <code>Art</code> 为对数序列，对数差分回归始于 <strong>1830 年</strong>）；而来自 Atkinson 与 Piketty（2010）的英国个人真实总收入（<code>Income</code>）、英国顶层 0.1% 收入者所占个人总收入份额（<code>Inequality</code>，按个人所得税前收入排序，不含多数资本利得）以及作者据此构造的顶层 0.1% 真实总收入对数序列（<code>Top income</code>），其可用样本与回归/协整检验期严格为 <strong>1908—2005 年</strong>（回归 $N = 96\text{–}99$）<sup><a href="#fn-26" class="fn-ref">[26]</a></sup><sup><a href="#fn-27" class="fn-ref">[27]</a></sup>。需要明确指出，<strong>原文检验的是“顶层 0.1% 个人收入份额/总收入”，而非“财富份额”，亦未将前 0.1% 群体等同于“金融从业精英”</strong>。</li>
+<li><strong>一阶差分共动检验（Table 4，1908—2005）</strong>：当仅以英国实际 GDP 增长率（<code>∆ GDP</code>，Model B1: $\beta=0.8027, \text{SE}=0.6322$）或个人总收入增长率（<code>∆ Income</code>，Model B2: $\beta=-0.0344, \text{SE}=0.1438$）解释艺术品实际回报时，系数均<strong>统计不显著</strong>（注：工作论文第 28 页排版中 <code>B(1)</code>/<code>B(3)</code> 的 <code>0.5199</code>/<code>0.6322</code> 与 <code>B(2)</code>/<code>B(4)</code> 的 <code>0.2849</code>/<code>0.1438</code> 存在排版换位，表 2 已作编辑重排并如实披露）；加入英国顶层 0.1% 收入份额变动（<code>∆ Inequality</code>）后，其系数在所有基准设定下均高度显著——控制 <code>∆ GDP</code> 时为 $12.9007^{***}$（$\text{SE}=3.3648$，Model B3），控制 <code>∆ Income</code> 时为 $14.3493^{***}$（$\text{SE}=4.1834$，Model B4，作者在正文第 15 页指出该模型下顶层 0.1% 收入份额每增加 1 个百分点，对应英国艺术品真实价格上涨约 <strong>14%</strong>）。进一步控制当年与滞后一期英国股票资本增值率（Panel C）后，<code>∆ Inequality</code> 仍在 5% 水平显著（Model C1: $8.7570^{**}$；Model C2: $9.5855^{**}$）。</li>
+<li><strong>长期协整检验与样本设定边界（Table 5、Table 6 Panel D &amp; Figure 2）</strong>：在 1908—2005 年<strong>基准无趋势项设定</strong>的 Johansen 协整检验中，英国股票总回报（Trace=5.6742, MaxEigen=5.6616）、股票资本增值（8.2766, 8.2750）、GDP（7.2942, 7.2465）与个人总收入（10.1755, 9.5352）<strong>均未拒绝“无协整关系”原假设</strong>；<strong>唯有英国顶层 0.1% 真实总收入（<code>Top income</code>）在 Trace 检验 1% 水平（$20.2675^{***}$）与最大特征值检验 5% 水平（$17.8214^{**}$）拒绝无协整</strong>（加入滞后英国股票资本增值外生变量后两者均达 1% 显著：$20.1233^{***}$ / $18.5579^{***}$；标准化协整系数分别为 $-0.4059^{***}$ [SE $0.0664$] 与 $-0.4045^{***}$ [SE $0.0653$]，即长期弹性约 $+0.41$）。同时须严谨说明：工作论文 Table 6 Panel D 的战后（1945 年后）子样本检验显示，个人总收入 <code>Income</code> 也出现了 5%/10% 的协整信号而 <code>Top income</code> 显著性减弱至 10%，因此上述区分严格限定于 1908—2005 年基准无趋势设定。在历史走势上（Figure 2, pp. 15, 34），尽管英国个人真实总收入在 1908 至 1960 年代末已接近翻两番，英国实际艺术品价格指数却直到 1960 年代末才重新超越一战前高位，恰与 20 世纪前半叶英国顶层 0.1% 收入份额大幅收缩的历史时期相吻合。</li>
 </ol>
 <div class="table-wrap"><table>
 <tr><th>原表与检验类型</th><th>模型/检验变量（1908–2005 英国数据）</th><th>估计值 / 统计量</th><th>标准误 / 参考说明</th><th>样本数 $N$ / 判定结果</th></tr>
-<tr><td>Table 4 Model B(1)</td><td>`∆ GDP`（单独回归 `∆ Art`）</td><td>`0.8027`</td><td>`(0.6322)`*</td><td>$N=99$，$R^2=0.0417$（<strong>不显著</strong>）</td></tr>
-<tr><td>Table 4 Model B(2)</td><td>`∆ Income`（英国个人总收入，单独）</td><td>`-0.0344`</td><td>`(0.1438)`*</td><td>$N=97$，$R^2=0.0002$（<strong>不显著</strong>）</td></tr>
-<tr><td>Table 4 Model B(3)</td><td>`∆ Inequality`（控 `∆ GDP=0.5199*`）</td><td><strong>`12.9007</strong><em>`</em>*</td><td>`(3.3648)`</td><td>$N=97$，$R^2=0.1436$（<strong>$p&lt;0.01$</strong>）</td></tr>
-<tr><td>Table 4 Model B(4)</td><td>`∆ Inequality`（控 `∆ Income=0.2849*`）</td><td><strong>`14.3493</strong><em>`</em>*</td><td>`(4.1834)`</td><td>$N=97$，$R^2=0.1223$（<strong>$p&lt;0.01$，约 +14%</strong>）</td></tr>
-<tr><td>Table 4 Model B(5)</td><td>`∆ Top income`（顶层 0.1% 真实收入对数差分）</td><td>`0.2587`</td><td>`(0.1635)`</td><td>$N=97$，$R^2=0.0296$（<strong>不显著</strong>）</td></tr>
-<tr><td>Table 4 Model C(1)</td><td>`∆ Inequality`（控 `∆ GDP` 与英国股指）</td><td><strong>`8.7570</strong>`**</td><td>`(3.8380)`</td><td>$N=96$，$R^2=0.2348$（<strong>$p&lt;0.05$</strong>）</td></tr>
-<tr><td>Table 4 Model C(2)</td><td>`∆ Inequality`（控 `∆ Income` 与英国股指）</td><td><strong>`9.5855</strong>`**</td><td>`(4.1283)`</td><td>$N=96$，$R^2=0.2347$（<strong>$p&lt;0.05$</strong>）</td></tr>
-<tr><td>Table 5 Panel A</td><td>Johansen（无外生）：`Equities`/`Eq.(cap)`/`GDP`/`Income`</td><td>Trace `5.67`/`8.28`/`7.29`/`10.18`</td><td>MaxEigen `5.66`/`8.28`/`7.25`/`9.54`</td><td>原表未印 $N$ 与临界值；<strong>均未拒绝无协整</strong></td></tr>
-<tr><td>Table 5 Panel A/B</td><td>Johansen：`Top income`（无外生 / +滞后股指）</td><td>Trace <strong>`20.2675</strong><em>`<strong> / </strong>`20.1233<strong></em>`</strong></td><td>MaxEigen <strong>`17.8214</strong>`<strong> / </strong>`18.5579<strong>*`</strong></td><td>标准化系数 <strong>`-0.4059</strong><em>`<strong> / </strong>`-0.4045<strong></em>`</strong></td></tr>
+<tr><td>Table 4 Model B(1)</td><td><code>∆ GDP</code>（单独回归 <code>∆ Art</code>）</td><td><code>0.8027</code></td><td><code>(0.6322)</code>*</td><td>$N=99$，$R^2=0.0417$（<strong>不显著</strong>）</td></tr>
+<tr><td>Table 4 Model B(2)</td><td><code>∆ Income</code>（英国个人总收入，单独）</td><td><code>-0.0344</code></td><td><code>(0.1438)</code>*</td><td>$N=97$，$R^2=0.0002$（<strong>不显著</strong>）</td></tr>
+<tr><td>Table 4 Model B(3)</td><td><code>∆ Inequality</code>（控 <code>∆ GDP=0.5199*</code>）</td><td><strong><code>12.9007***</code></strong></td><td><code>(3.3648)</code></td><td>$N=97$，$R^2=0.1436$（<strong>$p&lt;0.01$</strong>）</td></tr>
+<tr><td>Table 4 Model B(4)</td><td><code>∆ Inequality</code>（控 <code>∆ Income=0.2849*</code>）</td><td><strong><code>14.3493***</code></strong></td><td><code>(4.1834)</code></td><td>$N=97$，$R^2=0.1223$（<strong>$p&lt;0.01$，约 +14%</strong>）</td></tr>
+<tr><td>Table 4 Model B(5)</td><td><code>∆ Top income</code>（顶层 0.1% 真实收入对数差分）</td><td><code>0.2587</code></td><td><code>(0.1635)</code></td><td>$N=97$，$R^2=0.0296$（<strong>不显著</strong>）</td></tr>
+<tr><td>Table 4 Model C(1)</td><td><code>∆ Inequality</code>（控 <code>∆ GDP</code> 与英国股指）</td><td><strong><code>8.7570**</code></strong></td><td><code>(3.8380)</code></td><td>$N=96$，$R^2=0.2348$（<strong>$p&lt;0.05$</strong>）</td></tr>
+<tr><td>Table 4 Model C(2)</td><td><code>∆ Inequality</code>（控 <code>∆ Income</code> 与英国股指）</td><td><strong><code>9.5855**</code></strong></td><td><code>(4.1283)</code></td><td>$N=96$，$R^2=0.2347$（<strong>$p&lt;0.05$</strong>）</td></tr>
+<tr><td>Table 5 Panel A</td><td>Johansen（无外生）：<code>Equities</code>/<code>Eq.(cap)</code>/<code>GDP</code>/<code>Income</code></td><td>Trace <code>5.67</code>/<code>8.28</code>/<code>7.29</code>/<code>10.18</code></td><td>MaxEigen <code>5.66</code>/<code>8.28</code>/<code>7.25</code>/<code>9.54</code></td><td>原表未印 $N$ 与临界值；<strong>均未拒绝无协整</strong></td></tr>
+<tr><td>Table 5 Panel A/B</td><td>Johansen：<code>Top income</code>（无外生 / +滞后股指）</td><td>Trace <strong><code>20.2675***</code></strong> / <strong><code>20.1233***</code></strong></td><td>MaxEigen <strong><code>17.8214**</code></strong> / <strong><code>18.5579***</code></strong></td><td>标准化系数 <strong><code>-0.4059***</code></strong> / <strong><code>-0.4045***</code></strong></td></tr>
 </table></div>
-<p>&gt; <em>注：表 2 中 `B(1)/B(3)` 的 `0.6322 / 0.5199` 与 `B(2)/B(4)` 的 `0.1438 / 0.2849` 已据工作论文第 28 页排版换位作编辑重排披露；完整模型行（含 `Panel A` 与 `C(3)`）见 `data/04_goetzmann_2011_econometrics.csv`。</em></p>
+<blockquote><em>注：表 2 中 <code>B(1)/B(3)</code> 的 <code>0.6322 / 0.5199</code> 与 <code>B(2)/B(4)</code> 的 <code>0.1438 / 0.2849</code> 已据工作论文第 28 页排版换位作编辑重排披露；完整模型行（含 <code>Panel A</code> 与 <code>C(3)</code>）见 <code>data/04_goetzmann_2011_econometrics.csv</code>。</em></blockquote>
 <figure><img src="./figures/fig07_goetzmann_2011_econometrics.png" alt="图 7：英国顶层 0.1% 收入份额/总收入与艺术品真实价格计量结果（Goetzmann et al., 2011）" /><figcaption>图 7：英国顶层 0.1% 收入份额/总收入与艺术品真实价格计量结果（Goetzmann et al., 2011）</figcaption></figure>
-<p>将上述实证发现置于本文的理论框架中，还需要区分<strong>计量事实</strong>与<strong>宏观政治经济学阐释</strong>：Goetzmann 等人（2011）表 2 同时记录，1830—2007 年间英国艺术品扣除通胀后的年均对数资本回报率为 `3.20%`（标准差 `10.77%`），高于同期英国股票的纯资本增值（`2.16%`），但低于计入股息分红后的股票总回报（`6.51%`），且艺术品拍卖还伴随显著的非流动性与交易保管成本。托马斯·皮凯蒂在《21 世纪资本论》中提出的 $r &gt; g$（资本收益率长期高于经济增长率）并非 Goetzmann 等人直接检验的回归方程，而是解释“为何顶层收入与财富在 20 世纪后期重新高度集中”的宏观结构机制<sup><a href="#fn-28" class="fn-ref">[28]</a></sup>。在顶层群体积累速度持续快于实体经济的时期，高端拍卖市场（如 Art Basel &amp; UBS 报告所记录的当代高价拍卖中心集聚现象<sup><a href="#fn-29" class="fn-ref">[29]</a></sup>）与日内瓦、卢森堡等自由港免税仓储体系，便将唯一性艺术品吸纳为兼具<strong>“位置性地位符号”</strong>与<strong>跨代资产配置</strong>功能的符号垄断载体。至此，艺术在资本主义晚期完成了向“符号巴别塔”的异化。</p>
+<p>将上述实证发现置于本文的理论框架中，还需要区分<strong>计量事实</strong>与<strong>宏观政治经济学阐释</strong>：Goetzmann 等人（2011）表 2 同时记录，1830—2007 年间英国艺术品扣除通胀后的年均对数资本回报率为 <code>3.20%</code>（标准差 <code>10.77%</code>），高于同期英国股票的纯资本增值（<code>2.16%</code>），但低于计入股息分红后的股票总回报（<code>6.51%</code>），且艺术品拍卖还伴随显著的非流动性与交易保管成本。托马斯·皮凯蒂在《21 世纪资本论》中提出的 $r &gt; g$（资本收益率长期高于经济增长率）并非 Goetzmann 等人直接检验的回归方程，而是解释“为何顶层收入与财富在 20 世纪后期重新高度集中”的宏观结构机制<sup><a href="#fn-28" class="fn-ref">[28]</a></sup>。在顶层群体积累速度持续快于实体经济的时期，高端拍卖市场（如 Art Basel &amp; UBS 报告所记录的当代高价拍卖中心集聚现象<sup><a href="#fn-29" class="fn-ref">[29]</a></sup>）与日内瓦、卢森堡等自由港免税仓储体系，便将唯一性艺术品吸纳为兼具<strong>“位置性地位符号”</strong>与<strong>跨代资产配置</strong>功能的符号垄断载体。至此，艺术在资本主义晚期完成了向“符号巴别塔”的异化。</p>
 <hr />
 <h2>五、阶级立场下的艺术领域意识形态与“文艺新中产”</h2>
 <h3>5.1 商品的“惊险跳跃”与艺术领域的三大优势群体</h3>
@@ -200,7 +214,7 @@
 </ol>
 <figure><img src="./figures/fig08_class_and_platform_pareto.png" alt="图 8：受教育程度参与率梯度（2008 NEA SPPA）与流媒体播放量/市场集中度（Alpha Data / MIDiA）" /><figcaption>图 8：受教育程度参与率梯度（2008 NEA SPPA）与流媒体播放量/市场集中度（Alpha Data / MIDiA）</figcaption></figure>
 <p>艺术理论家与文化知识精英具有鲜明的<strong>历史两相性</strong>：在早期民间娱乐争夺合法性的抗争阶段，他们代表大众经验为新媒介辩护，充当进步力量；一旦理论建构成熟、自身掌握了“观念之秤”的阐释垄断权，部分原本不具备政治或财富优势的理论家便能将<strong>阐释权变现为声望、教职与高薪顾问权力</strong>。受其自身阶级地位的局限，他们必然迎合资本与权力的精英趣味，如同中世纪教会垄断《圣经》阐释权一般，转而成为压制下一代大众娱乐的保守阻碍力量。</p>
-<p>在经验证据层面，受教育程度（可作为具身化文化资本 $K_{\text{cult}}$ 某一维度的经验代理指标）与高复杂度艺术活动参与率之间存在显著的正向关联。根据美国国家艺术基金会（NEA）<strong>《2008 年公众艺术参与调查》（2008 SPPA，Research Report #49）</strong>同一调查年份、全成年人及未合并原始六档学历的官方统计表（见图 8a 与 `data/05_nea_2008_sppa_education.csv`）<sup><a href="#fn-33" class="fn-ref">[33]</a></sup><sup><a href="#fn-34" class="fn-ref">[34]</a></sup>：在过去 12 个月内，全美成年人（2.248 亿）参与至少一项基准艺术活动、参观美术馆/画廊、观看古典音乐会与现场歌剧的比例分别为 `34.6%`、`22.7%`、`9.3%` 与 `2.1%`；按学历分层，<strong>拥有研究生学历群体分别为 `67.3%`（Figure 3-2, p. 14）、`52.2%`（Figure 3-14, p. 27）、`27.1%` 与 `7.3%`（Figure 3-11, p. 22）；大学本科为 `57.2%`、`40.6%`、`16.7%`、`4.1%`；大学肄业/专科为 `38.1%`、`23.8%`、`9.1%`、`1.7%`；高中毕业为 `19.0%`、`9.6%`、`3.1%`、`0.7%`；高中未毕业为 `14.5%`、`9.2%`、`2.3%`、`0.5%`；而小学学历群体则为 `6.5%`、`3.8%`、`1.8%` 与 `0.2%`</strong>。本文将这种随学历陡峭上升的参与率梯度解释为“文化资本筛选效应”，属于理论层面的机制归因。</p>
+<p>在经验证据层面，受教育程度（可作为具身化文化资本 $K_{\text{cult}}$ 某一维度的经验代理指标）与高复杂度艺术活动参与率之间存在显著的正向关联。根据美国国家艺术基金会（NEA）<strong>《2008 年公众艺术参与调查》（2008 SPPA，Research Report #49）</strong>同一调查年份、全成年人及未合并原始六档学历的官方统计表（见图 8a 与 <code>data/05_nea_2008_sppa_education.csv</code>）<sup><a href="#fn-33" class="fn-ref">[33]</a></sup><sup><a href="#fn-34" class="fn-ref">[34]</a></sup>：在过去 12 个月内，全美成年人（2.248 亿）参与至少一项基准艺术活动、参观美术馆/画廊、观看古典音乐会与现场歌剧的比例分别为 <code>34.6%</code>、<code>22.7%</code>、<code>9.3%</code> 与 <code>2.1%</code>；按学历分层，<strong>拥有研究生学历群体分别为 <code>67.3%</code>（Figure 3-2, p. 14）、<code>52.2%</code>（Figure 3-14, p. 27）、<code>27.1%</code> 与 <code>7.3%</code>（Figure 3-11, p. 22）；大学本科为 <code>57.2%</code>、<code>40.6%</code>、<code>16.7%</code>、<code>4.1%</code>；大学肄业/专科为 <code>38.1%</code>、<code>23.8%</code>、<code>9.1%</code>、<code>1.7%</code>；高中毕业为 <code>19.0%</code>、<code>9.6%</code>、<code>3.1%</code>、<code>0.7%</code>；高中未毕业为 <code>14.5%</code>、<code>9.2%</code>、<code>2.3%</code>、<code>0.5%</code>；而小学学历群体则为 <code>6.5%</code>、<code>3.8%</code>、<code>1.8%</code> 与 <code>0.2%</code></strong>。本文将这种随学历陡峭上升的参与率梯度解释为“文化资本筛选效应”，属于理论层面的机制归因。</p>
 <h3>5.2 艺术的两次阶级化</h3>
 <p>明确了三大优势群体之后，艺术阶级性的形成可以拆解为<strong>两次历史性的阶级化</strong>：</p>
 <ul>
@@ -267,7 +281,7 @@
 <p>只要资本主义私有制与资本增殖逻辑依然支配着数字基础设施，这一短暂的“技术赋权窗口”就必然被<strong>晚期平台资本异化（Late Platform Capital Alienation）</strong>所收编：</p>
 <ol>
 <li><strong>货币门票取消了，但注意力地租与算法霸权接管了“观念之秤”</strong>：流媒体平台与短视频巨头免除了普通用户的直接货币门票，却通过不透明的黑箱推荐算法取代了传统学院派批评家，将大众碎片化的剩余精力高效收割并转卖给广告资本与订阅体系。</li>
-<li><strong>极端的马太效应集中了几乎所有输出与消费分配</strong>：如前文图 8(b) 所示，在看似“人人都能上传作品”的流媒体生态中，Alpha Data（2020）所覆盖的约 160 万名流媒体艺人中，<strong>Top $1\%$ 艺人占据了 $90\%$ 的播放量，Bottom $90\%$ 艺人仅分得 $0.6\%$</strong>；而在版权与营收结构上，据 MIDiA Research 发布的 2024 年全球录制音乐市场报告<sup><a href="#fn-38" class="fn-ref">[38]</a></sup>，含扩展权益的全球录制音乐总营收达 <strong>362 亿美元</strong>（不含扩展权益为 <strong>321 亿美元</strong>），其中非三大厂牌营收为 <strong>107 亿美元</strong>（MIDiA 公布市场份额 <strong>29.7%</strong>，按四舍五入数 `10.7/36.2` 计为 `29.56%`），艺人自主发行（Artists Direct）约为 <strong>20 亿美元</strong>（约 <strong>5.5%</strong>）；按含扩展权益的 362 亿美元总盘扣除上述两项所得的<strong>推算残差（derived residual）</strong>，<strong>环球（UMG）、索尼（SMG）、华纳（WMG）三大唱片集团仍占据约 $65\%$（约 235 亿美元）的市场份额</strong>（不同年份与是否计入扩展权益/自主发行口径会影响具体百分比，但高度集中的寡头格局不变）。在生成式人工智能（AIGC）加速普及的当下，大平台与大资本正进一步压低边际制作成本，使创作回报与头部曝光面临更剧烈的极化压力。</li>
+<li><strong>极端的马太效应集中了几乎所有输出与消费分配</strong>：如前文图 8(b) 所示，在看似“人人都能上传作品”的流媒体生态中，Alpha Data（2020）所覆盖的约 160 万名流媒体艺人中，<strong>Top $1\%$ 艺人占据了 $90\%$ 的播放量，Bottom $90\%$ 艺人仅分得 $0.6\%$</strong>；而在版权与营收结构上，据 MIDiA Research 发布的 2024 年全球录制音乐市场报告<sup><a href="#fn-38" class="fn-ref">[38]</a></sup>，含扩展权益的全球录制音乐总营收达 <strong>362 亿美元</strong>（不含扩展权益为 <strong>321 亿美元</strong>），其中非三大厂牌营收为 <strong>107 亿美元</strong>（MIDiA 公布市场份额 <strong>29.7%</strong>，按四舍五入数 <code>10.7/36.2</code> 计为 <code>29.56%</code>），艺人自主发行（Artists Direct）约为 <strong>20 亿美元</strong>（约 <strong>5.5%</strong>）；按含扩展权益的 362 亿美元总盘扣除上述两项所得的<strong>推算残差（derived residual）</strong>，<strong>环球（UMG）、索尼（SMG）、华纳（WMG）三大唱片集团仍占据约 $65\%$（约 235 亿美元）的市场份额</strong>（不同年份与是否计入扩展权益/自主发行口径会影响具体百分比，但高度集中的寡头格局不变）。在生成式人工智能（AIGC）加速普及的当下，大平台与大资本正进一步压低边际制作成本，使创作回报与头部曝光面临更剧烈的极化压力。</li>
 </ol>
 <hr />
 <h2>结 语</h2>
