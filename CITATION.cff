@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this preprint, replication dataset, or figure generation code, please cite it as below."
+title: "A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations"
+type: dataset
+authors:
+  - family-names: "Zhang"
+    given-names: "Yuzhu"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0008-8914-7733"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/SolaNoKan/Marxist-Art-Sociology"
+url: "https://osf.io/preprints/socarxiv/8raqp_v1"
+keywords:
+  - "Sociology of Art"
+  - "Marxist Political Economy"
+  - "Value Dominance"
+  - "Sign-Value"
+  - "Surplus Energy"
+  - "Cultural Capital"
+  - "Top Income Concentration"

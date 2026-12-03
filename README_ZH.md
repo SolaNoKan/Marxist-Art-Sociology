@@ -4,6 +4,7 @@
 
 **作者**：张雨竹（Yuzhu Zhang · 独立研究者 · ORCID: [0009-0008-8914-7733](https://orcid.org/0009-0008-8914-7733)）
 
+[![SocArXiv Preprint](https://img.shields.io/badge/SocArXiv-Preprint%208raqp__v1-8C1D40?style=flat-square)](https://osf.io/preprints/socarxiv/8raqp_v1)
 [![中文精排全文 HTML](https://img.shields.io/badge/Open%20Access-中文全文%20HTML-C8A850?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
 [![English Full Paper HTML](https://img.shields.io/badge/Open%20Access-English%20Full%20Paper%20HTML-2F6F9F?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/)
 [![Replication Data](https://img.shields.io/badge/Data-6%20Empirical%20CSVs-5CE1E6?style=flat-square)](./data/)
@@ -15,6 +16,7 @@
 
 ### 在线阅读与快速入口
 
+- **SocArXiv 预印本主页**：[https://osf.io/preprints/socarxiv/8raqp_v1](https://osf.io/preprints/socarxiv/8raqp_v1)
 - **在线精排期刊版（中文 · GitHub Pages）**：[https://solanokan.github.io/Marxist-Art-Sociology/zh.html](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
 - **在线精排期刊版（英文默认 · GitHub Pages）**：[https://solanokan.github.io/Marxist-Art-Sociology/](https://solanokan.github.io/Marxist-Art-Sociology/)
 - **论文全文（中文 Markdown）**：[paper/马克思主义新艺术社会论_严谨修订版.md](./paper/马克思主义新艺术社会论_严谨修订版.md)
@@ -50,6 +52,9 @@ Marxist-Art-Sociology/
 ├── zh.html                                     # GitHub Pages 精排全文入口（中文）
 ├── README.md                                   # Repository Homepage (English Default)
 ├── README_ZH.md                                # 中文仓库主页（Chinese Homepage）
+├── CITATION.cff                                # Standardized Software & Dataset Citation Metadata
+├── .zenodo.json                                # Zenodo Archive Metadata
+├── LICENSE                                     # CC BY 4.0 License
 ├── paper/
 │   ├── A_Neo_Marxist_Sociology_of_Art_Revised.md   # English Full Paper (Markdown)
 │   ├── A_Neo_Marxist_Sociology_of_Art_Revised.html # English Full Paper (Standalone HTML)
@@ -67,4 +72,4 @@ Marxist-Art-Sociology/
 
 ### 引用格式（Citation）
 
-> 张雨竹（Yuzhu Zhang）.（2026）.《马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术四阶段演进模型》（严谨修订版）. 独立研究者（ORCID: 0009-0008-8914-7733）. GitHub Open-Access Preprint & Replication Package: https://github.com/SolaNoKan/Marxist-Art-Sociology
+> 张雨竹（Yuzhu Zhang）.（2026）.《马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术四阶段演进模型》（严谨修订版）. 独立研究者（ORCID: 0009-0008-8914-7733）. SocArXiv Preprint: https://osf.io/preprints/socarxiv/8raqp_v1 · GitHub Replication Package: https://github.com/SolaNoKan/Marxist-Art-Sociology

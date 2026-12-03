@@ -4,6 +4,7 @@
 
 **Author**: Yuzhu Zhang (Independent Researcher · ORCID: [0009-0008-8914-7733](https://orcid.org/0009-0008-8914-7733))
 
+[![SocArXiv Preprint](https://img.shields.io/badge/SocArXiv-Preprint%208raqp__v1-8C1D40?style=flat-square)](https://osf.io/preprints/socarxiv/8raqp_v1)
 [![English Full Paper HTML](https://img.shields.io/badge/Open%20Access-English%20Full%20Paper%20HTML-2F6F9F?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/)
 [![中文精排全文 HTML](https://img.shields.io/badge/Open%20Access-中文全文%20HTML-C8A850?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
 [![Replication Data](https://img.shields.io/badge/Data-6%20Empirical%20CSVs-5CE1E6?style=flat-square)](./data/)
@@ -15,6 +16,7 @@
 
 ### Online Reading & Quick Links
 
+- **SocArXiv Preprint**: [https://osf.io/preprints/socarxiv/8raqp_v1](https://osf.io/preprints/socarxiv/8raqp_v1)
 - **Online Typeset Edition (English Default · GitHub Pages)**: [https://solanokan.github.io/Marxist-Art-Sociology/](https://solanokan.github.io/Marxist-Art-Sociology/)
 - **Online Typeset Edition (Chinese · GitHub Pages)**: [https://solanokan.github.io/Marxist-Art-Sociology/zh.html](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
 - **Full Paper (English Markdown)**: [paper/A_Neo_Marxist_Sociology_of_Art_Revised.md](./paper/A_Neo_Marxist_Sociology_of_Art_Revised.md)
@@ -50,6 +52,9 @@ Marxist-Art-Sociology/
 ├── zh.html                                     # GitHub Pages 精排全文入口（中文）
 ├── README.md                                   # Repository Homepage (English Default)
 ├── README_ZH.md                                # 中文仓库主页（Chinese Homepage）
+├── CITATION.cff                                # Standardized Software & Dataset Citation Metadata
+├── .zenodo.json                                # Zenodo Archive Metadata
+├── LICENSE                                     # CC BY 4.0 License
 ├── paper/
 │   ├── A_Neo_Marxist_Sociology_of_Art_Revised.md   # English Full Paper (Markdown)
 │   ├── A_Neo_Marxist_Sociology_of_Art_Revised.html # English Full Paper (Standalone HTML)
@@ -67,4 +72,4 @@ Marxist-Art-Sociology/
 
 ### Citation
 
-> Zhang, Yuzhu. (2026). *A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations* (Revised Edition). Independent Researcher (ORCID: 0009-0008-8914-7733). Open-Access Preprint & Replication Package: https://github.com/SolaNoKan/Marxist-Art-Sociology
+> Zhang, Yuzhu. (2026). *A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations* (Revised Edition). Independent Researcher (ORCID: 0009-0008-8914-7733). SocArXiv Preprint: https://osf.io/preprints/socarxiv/8raqp_v1 · Replication Package: https://github.com/SolaNoKan/Marxist-Art-Sociology
