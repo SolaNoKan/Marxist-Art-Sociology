@@ -1,6 +1,8 @@
 # A Neo-Marxist Sociology of Art
-## A Four-Stage Evolutionary Model under Value Dominance, Surplus Energy, and Class Perspective
+## A Four-Stage Model of Artistic Valuation and Class Relations
 *马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术四阶段演进模型*
+
+**Author**: Yuzhu Zhang (Independent Researcher · ORCID: [0009-0008-8914-7733](https://orcid.org/0009-0008-8914-7733))
 
 [![English Full Paper HTML](https://img.shields.io/badge/Open%20Access-English%20Full%20Paper%20HTML-2F6F9F?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/)
 [![中文精排全文 HTML](https://img.shields.io/badge/Open%20Access-中文全文%20HTML-C8A850?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
@@ -53,7 +55,8 @@ Marxist-Art-Sociology/
 │   ├── A_Neo_Marxist_Sociology_of_Art_Revised.html # English Full Paper (Standalone HTML)
 │   ├── 马克思主义新艺术社会论_严谨修订版.md     # 中文论文全文（Markdown）
 │   ├── 马克思主义新艺术社会论_严谨修订版.html   # 中文论文全文（独立 HTML）
-│   └── figures/                                # 8 High-Resolution Theoretical & Empirical Figures
+│   ├── figures/                                  # 8 Chinese High-Resolution Figures
+│   └── figures_en/                               # 8 Native English High-Resolution Figures
 ├── data/                                       # 6 Cleaned Empirical Datasets (CSV)
 ├── docs/                                       # Theoretical Alignment & Empirical Data Audit Reports
 ├── scripts/                                    # Figure Generation, HTML Build, Data Loader & Video Scripts
@@ -64,4 +67,4 @@ Marxist-Art-Sociology/
 
 ### Citation
 
-> *A Neo-Marxist Sociology of Art: A Four-Stage Evolutionary Model under Value Dominance, Surplus Energy, and Class Perspective* (Revised Edition, 2026). GitHub Open-Access Preprint & Replication Package: https://github.com/SolaNoKan/Marxist-Art-Sociology
+> Zhang, Yuzhu. (2026). *A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations* (Revised Edition). Independent Researcher (ORCID: 0009-0008-8914-7733). Open-Access Preprint & Replication Package: https://github.com/SolaNoKan/Marxist-Art-Sociology
