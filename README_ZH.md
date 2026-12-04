@@ -4,7 +4,6 @@
 
 **作者**：张雨竹（Yuzhu Zhang · 独立研究者 · ORCID: [0009-0008-8914-7733](https://orcid.org/0009-0008-8914-7733)）
 
-[![SocArXiv Preprint](https://img.shields.io/badge/SocArXiv-Preprint%208raqp__v1-8C1D40?style=flat-square)](https://osf.io/preprints/socarxiv/8raqp_v1)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24784950.svg)](https://doi.org/10.5281/zenodo.24784950)
 [![中文精排全文 HTML](https://img.shields.io/badge/Open%20Access-中文全文%20HTML-C8A850?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
 [![English Full Paper HTML](https://img.shields.io/badge/Open%20Access-English%20Full%20Paper%20HTML-2F6F9F?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/)
@@ -17,7 +16,6 @@
 
 ### 在线阅读与快速入口
 
-- **SocArXiv 预印本主页**：[https://osf.io/preprints/socarxiv/8raqp_v1](https://osf.io/preprints/socarxiv/8raqp_v1)
 - **Zenodo 数据集永久 DOI**：[https://doi.org/10.5281/zenodo.24784950](https://doi.org/10.5281/zenodo.24784950)（[Zenodo 归档页](https://zenodo.org/records/24784950)）
 - **在线精排期刊版（中文 · GitHub Pages）**：[https://solanokan.github.io/Marxist-Art-Sociology/zh.html](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
 - **在线精排期刊版（英文默认 · GitHub Pages）**：[https://solanokan.github.io/Marxist-Art-Sociology/](https://solanokan.github.io/Marxist-Art-Sociology/)
@@ -74,4 +72,4 @@ Marxist-Art-Sociology/
 
 ### 引用格式（Citation）
 
-> 张雨竹（Yuzhu Zhang）.（2026）.《马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术价值模型与规范边界》（严谨修订版）. 独立研究者（ORCID: 0009-0008-8914-7733）. SocArXiv Preprint: https://osf.io/preprints/socarxiv/8raqp_v1 · Zenodo Dataset DOI: https://doi.org/10.5281/zenodo.24784950 · GitHub: https://github.com/SolaNoKan/Marxist-Art-Sociology
+> 张雨竹（Yuzhu Zhang）.（2026）.《马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术价值模型与规范边界》（严谨修订版）. 独立研究者（ORCID: 0009-0008-8914-7733）. Zenodo Dataset DOI: https://doi.org/10.5281/zenodo.24784950 · GitHub: https://github.com/SolaNoKan/Marxist-Art-Sociology

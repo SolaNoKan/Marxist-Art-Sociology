@@ -1,10 +1,9 @@
 # A Neo-Marxist Sociology of Art
 ## A Four-Stage Model of Artistic Valuation and Class Relations
-*马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术四阶段演进模型*
+*马克思主义新艺术社会论——价值支配、剩余精力与阶级视角下的艺术价值模型与规范边界*
 
 **Author**: Yuzhu Zhang (Independent Researcher · ORCID: [0009-0008-8914-7733](https://orcid.org/0009-0008-8914-7733))
 
-[![SocArXiv Preprint](https://img.shields.io/badge/SocArXiv-Preprint%208raqp__v1-8C1D40?style=flat-square)](https://osf.io/preprints/socarxiv/8raqp_v1)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24784950.svg)](https://doi.org/10.5281/zenodo.24784950)
 [![English Full Paper HTML](https://img.shields.io/badge/Open%20Access-English%20Full%20Paper%20HTML-2F6F9F?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/)
 [![中文精排全文 HTML](https://img.shields.io/badge/Open%20Access-中文全文%20HTML-C8A850?style=flat-square)](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
@@ -17,7 +16,6 @@
 
 ### Online Reading & Quick Links
 
-- **SocArXiv Preprint**: [https://osf.io/preprints/socarxiv/8raqp_v1](https://osf.io/preprints/socarxiv/8raqp_v1)
 - **Zenodo Replication Dataset DOI**: [https://doi.org/10.5281/zenodo.24784950](https://doi.org/10.5281/zenodo.24784950) ([Zenodo Record](https://zenodo.org/records/24784950))
 - **Online Typeset Edition (English Default · GitHub Pages)**: [https://solanokan.github.io/Marxist-Art-Sociology/](https://solanokan.github.io/Marxist-Art-Sociology/)
 - **Online Typeset Edition (Chinese · GitHub Pages)**: [https://solanokan.github.io/Marxist-Art-Sociology/zh.html](https://solanokan.github.io/Marxist-Art-Sociology/zh.html)
@@ -74,4 +72,4 @@ Marxist-Art-Sociology/
 
 ### Citation
 
-> Zhang, Yuzhu. (2026). *A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations* (Revised Edition). Independent Researcher (ORCID: 0009-0008-8914-7733). SocArXiv Preprint: https://osf.io/preprints/socarxiv/8raqp_v1 · Zenodo Dataset DOI: https://doi.org/10.5281/zenodo.24784950 · GitHub: https://github.com/SolaNoKan/Marxist-Art-Sociology
+> Zhang, Yuzhu. (2026). *A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations* (Revised Edition). Independent Researcher (ORCID: 0009-0008-8914-7733). Zenodo Dataset DOI: https://doi.org/10.5281/zenodo.24784950 · GitHub: https://github.com/SolaNoKan/Marxist-Art-Sociology

@@ -1,7 +1,7 @@
 {
   "title": "Replication Package and Bilingual Preprint: A Neo-Marxist Sociology of Art",
   "upload_type": "dataset",
-  "description": "Cleaned empirical datasets (6 CSVs), Python figure/HTML/PDF build and verification scripts, theoretical alignment & empirical audit notes, and bilingual (English/Chinese) revised manuscripts accompanying the SocArXiv preprint 'A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations'.",
+  "description": "Cleaned empirical datasets (6 CSVs), Python figure/HTML/PDF build and verification scripts, theoretical alignment & empirical audit notes, and bilingual (English/Chinese) revised manuscripts for 'A Neo-Marxist Sociology of Art: A Four-Stage Model of Artistic Valuation and Class Relations'.",
   "creators": [
     {
       "name": "Zhang, Yuzhu",
@@ -21,15 +21,10 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://osf.io/preprints/socarxiv/8raqp_v1",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-preprint"
-    },
-    {
       "identifier": "https://github.com/SolaNoKan/Marxist-Art-Sociology",
       "relation": "isIdenticalTo",
       "resource_type": "dataset"
     }
   ],
-  "notes": "Companion replication package for SocArXiv preprint https://osf.io/preprints/socarxiv/8raqp_v1."
+  "notes": "Companion replication package and bilingual working paper hosted at https://solanokan.github.io/Marxist-Art-Sociology/."
 }
